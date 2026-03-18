@@ -79,10 +79,10 @@ class ProductCard extends StatelessWidget {
 
       if (title == 'Shoes' || title == 'Nike Air Max')
         Container(
-          padding: EdgeInsets.symmetric(horizontal: 10, vertical: 4),
+          padding: EdgeInsets.symmetric(horizontal: 8, vertical: 4),
           decoration: BoxDecoration(
             color: const Color.fromARGB(255, 104, 174, 17),
-            borderRadius: BorderRadius.circular(10),
+            borderRadius: BorderRadius.circular(8),
           ),
 
           child: Text(
@@ -97,10 +97,10 @@ class ProductCard extends StatelessWidget {
 
       if (title == 'Leather Bag')
         Container(
-          padding: EdgeInsets.symmetric(horizontal: 15, vertical: 4),
+          padding: EdgeInsets.symmetric(horizontal: 8, vertical: 4),
           decoration: BoxDecoration(
             color: const Color.fromARGB(255, 104, 174, 17),
-            borderRadius: BorderRadius.circular(10),
+            borderRadius: BorderRadius.circular(8),
           ),
 
           child: Text(
@@ -115,10 +115,10 @@ class ProductCard extends StatelessWidget {
 
       if (title == 'Headphones')
         Container(
-          padding: EdgeInsets.symmetric(horizontal: 15, vertical: 4),
+          padding: EdgeInsets.symmetric(horizontal: 8, vertical: 4),
           decoration: BoxDecoration(
             color: const Color.fromARGB(255, 104, 174, 17),
-            borderRadius: BorderRadius.circular(10),
+            borderRadius: BorderRadius.circular(8),
           ),
 
           child: Text(
@@ -135,15 +135,21 @@ class ProductCard extends StatelessWidget {
       Row(
         mainAxisAlignment: MainAxisAlignment.center,
         children: [
-          for (int i = 0; i < 5; i++) ...[
+          for (int i = 0; i < 4; i++) ...[
             IconButton(
               onPressed: () {},
               icon: Icon(Icons.star_outlined),
-              iconSize: 15,
+              iconSize: 16,
               color: Colors.amber,
+              padding: EdgeInsets.zero,
             ),
-            
           ],
+          IconButton(
+            onPressed: () {},
+            icon: Icon(Icons.star_half),
+            iconSize: 16,
+            color: Colors.amber,
+          ),
         ],
       ),
 
@@ -190,6 +196,17 @@ class ProductCard extends StatelessWidget {
         child: Align(
           alignment: Alignment.bottomCenter,
           child: ElevatedButton(onPressed: () {}, child: Text('Buy Now')),
+        ),
+      ),
+
+      SizedBox(height: 14),
+      SizedBox(
+        width: double.infinity,
+        child: Align(
+          child: Align(
+            alignment: Alignment.center,
+            child: OutlinedButton(onPressed: () {}, child: Text('Favorite')),
+          ),
         ),
       ),
     ];

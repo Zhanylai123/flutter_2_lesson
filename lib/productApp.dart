@@ -12,8 +12,10 @@ class ProductApp extends StatelessWidget {
         centerTitle: true,
         backgroundColor: Colors.amber,
         ),
-        body:Padding(padding: EdgeInsets.all(16),
+        body:SingleChildScrollView(
+          child: Padding(padding: EdgeInsets.all(16),
         child: Column(
+          
           children: [
             Row(
               children: [
@@ -52,6 +54,6 @@ class ProductApp extends StatelessWidget {
         )
         )
       )
-    );
+    ),);
   }
 }
